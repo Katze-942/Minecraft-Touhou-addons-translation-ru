@@ -1,0 +1,32 @@
+{
+  "name": "Меню",
+  "icon": "maid_restaurant:portable_menu",
+  "category": "maid_restaurant:glossary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы сделать заказ, откройте $(#055864)меню$() правой кнопкой мыши.$(br2)Чтобы изменить блюда или привязать ресторан, нажмите на $(#055864)закладку$() справа вверху."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "maid_restaurant:portable_menu",
+      "title": "Карманное меню",
+      "text": "Сделайте меню из $(l:maid_restaurant:glossary/cooking_guide)$(#055864)$(n)руководств по кулинарии$()$(). Держа его в руке, нажимайте ПКМ по блокам, чтобы отметить или снять $(l:maid_restaurant:glossary/serve_target)$(#055864)$(n)места подачи$()$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "После заказа карманное меню забывает места подачи. Это удобно, если вы каждый раз заказываете еду в новое место."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "maid_restaurant:bell_menu",
+      "title": "Меню со звонком",
+      "text": "Соедините любое меню со $(l:maid_restaurant:glossary/order_bell)$(#055864)$(n)звонком для заказов$()$(). Выберите блюда, отправьте заказ и нажмите ПКМ по звонку."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Места подачи запоминает сам звонок. В меню вы только выбираете блюда. Это удобно для столиков с постоянными местами."
+    }
+  ],
+  "sortnum": 7
+}

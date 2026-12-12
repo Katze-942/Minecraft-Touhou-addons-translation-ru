@@ -1,0 +1,16 @@
+{
+  "name": "Хранилища горничных",
+  "icon": "minecraft:chest",
+  "category": "maid_restaurant:glossary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Горничные могут брать предметы из некоторых хранилищ и класть их туда. Подходят блоки с поддержкой хранения предметов через NeoForge Capability."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Горничные также используют корзину для фруктов и стол из Kaleidoscope Cookery, а ещё терминалы Applied Energistics 2 и Refined Storage."
+    }
+  ],
+  "sortnum": 4
+}

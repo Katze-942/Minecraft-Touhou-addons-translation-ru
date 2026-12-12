@@ -1,0 +1,14 @@
+{
+  "name": "Ящик творческого режима",
+  "icon": "maid_restaurant:creative_crate",
+  "category": "maid_restaurant:glossary",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "maid_restaurant:creative_crate",
+      "title": "Творческий ящик",
+      "text": "Это $(l:maid_restaurant:glossary/maid_storage)$(#055864)$(n)хранилище$()$() с бесконечным запасом предметов. Удобно для проверки работы ресторана."
+    }
+  ],
+  "sortnum": 5
+}

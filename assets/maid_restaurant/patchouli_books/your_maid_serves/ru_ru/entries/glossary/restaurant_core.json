@@ -1,0 +1,19 @@
+{
+  "name": "Ядро ресторана",
+  "icon": "maid_restaurant:restaurant_core",
+  "category": "maid_restaurant:glossary",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "maid_restaurant:restaurant_core",
+      "title": "Ядро ресторана",
+      "text": "Ядро обрабатывает $(#055864)особые заказы$(). Нажмите ПКМ и введите название ресторана вверху. Ниже расположены 12 ячеек для заказов."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Обработка заказов",
+      "text": "Ядро проверяет 12 ячеек по очереди, по 20 тактов на каждую. Пока доступен один особый заказ — $(l:maid_restaurant:glossary/restock_order)$(#055864)$(n)пополнение запасов$()$(). Положите его в ячейку, и ядро будет следить за запасами."
+    }
+  ],
+  "sortnum": 10
+}

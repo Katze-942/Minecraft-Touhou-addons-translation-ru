@@ -1,0 +1,21 @@
+{
+  "item.solmaid.food_book": "Дневник питания",
+  "gui.solmaid.title.total_view": "Обзор",
+  "gui.solmaid.title.tasted_food": "Уже пробовала",
+  "gui.solmaid.title.untried_food": "Ещё не пробовала",
+  "gui.solmaid.total_view.food_eaten": "Попробовано видов еды:",
+  "gui.solmaid.total_view.hp_gained": "Бонус к здоровью:",
+  "gui.solmaid.total_view.armor_gained": "Бонус к броне:",
+  "gui.solmaid.total_view.attack_damage_gained": "Бонус к урону:",
+  "message.solmaid.milestones_achieved": "Пройдено новых этапов: %s!",
+  "message.solmaid.hearts": "%s к максимальному здоровью",
+  "message.solmaid.armor": "%s к броне",
+  "message.solmaid.attack_damage": "%s к урону",
+  "message.solmaid.favorability_increased": "Привязанность +%s",
+  "message.solmaid.finished": "Ваша горничная наконец утолила жажду новых вкусов.",
+  "tooltip.solmaid.jade.eaten_count": "Попробовано видов еды: %s",
+  "tooltip.solmaid.jade.eaten": "Горничная уже это пробовала",
+  "tooltip.solmaid.jade.not_eaten": "Горничная ещё этого не пробовала. Как думаете, ей понравится?",
+  "tooltip.solmaid.jade.blacklisted": "Не учитывается: в чёрном списке",
+  "tooltip.solmaid.jade.not_whitelisted": "Не учитывается: нет в белом списке"
+}

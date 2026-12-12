@@ -1,0 +1,14 @@
+{
+  "item.maid_sophi_compat.wireless_io_exp": "§aРазрыв опыта",
+  "gui.maid_sophi_compat.wireless_io_exp.mode.maid_to_container": "Горничная → Контейнер",
+  "gui.maid_sophi_compat.wireless_io_exp.mode.container_to_maid": "Контейнер → Горничная",
+  "gui.maid_sophi_compat.wireless_io_exp.retain_level": "Сколько уровней оставить горничной",
+  "gui.maid_sophi_compat.wireless_io_exp.retain_level.short": "Оставить ур.",
+  "tooltip.maid_sophi_compat.wireless_io_exp.mode.maid_to_container": "Режим: горничная → контейнер",
+  "tooltip.maid_sophi_compat.wireless_io_exp.mode.container_to_maid": "Режим: контейнер → горничная",
+  "tooltip.maid_sophi_compat.wireless_io_exp.retain_level": "Оставить горничной уровней: %s",
+  "tooltip.maid_sophi_compat.wireless_io_exp.binding.has": "Координаты контейнера: %s, %s, %s",
+  "tooltip.maid_sophi_compat.wireless_io_exp.binding.none": "Контейнер для опыта не привязан",
+  "tooltip.maid_sophi_compat.wireless_io_exp.usage.1": "С этим украшением горничная может передавать опыт в подходящий контейнер и забирать его оттуда.",
+  "tooltip.maid_sophi_compat.wireless_io_exp.usage.2": "Для привязки присядьте и нажмите ПКМ по контейнеру. Для настройки нажмите ПКМ по воздуху."
+}

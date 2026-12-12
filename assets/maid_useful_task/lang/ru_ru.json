@@ -1,0 +1,19 @@
+{
+  "task.maid_useful_task.maid_tree": "Лесоруб",
+  "task.maid_useful_task.maid_tree.desc": "Горничная рубит деревья поблизости и сажает на их месте новые.",
+  "task.maid_useful_task.locate": "Поиск",
+  "task.maid_useful_task.locate.desc": "Горничная ищет постройку или вашу точку возрождения в зависимости от предмета у неё в руке.",
+  "task.maid_useful_task.revive_player": "Спасение игроков",
+  "task.maid_useful_task.revive_player.desc": "Горничная помогает подняться истекающим кровью игрокам поблизости.",
+  "key.maid_useful_tasks.switch_vehicle_control": "Сменить режим управления транспортом",
+  "maid_useful_task.allow_handle_vehicle.none": "Горничная не управляет транспортом",
+  "maid_useful_task.allow_handle_vehicle.rot_only": "Горничная может только поворачивать",
+  "maid_useful_task.allow_handle_vehicle.full": "Горничная полностью управляет транспортом",
+  "key.maid_useful_tasks.categories.main": "Полезные задачи горничной",
+  "gui.maid_useful_task.logging.plant": "Сажать деревья",
+  "gui.maid_useful_task.no": "Нет",
+  "gui.maid_useful_task.yes": "Да",
+  "gui.maid_useful_task.revive.ownerOnly": "Спасать только хозяина",
+  "gui.maid_useful_task.logging.block_up": "Ставить блоки под себя",
+  "gui.maid_useful_task.logging.skip_non_nature": "Пропускать брёвна, поставленные игроками"
+}

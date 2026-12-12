@@ -1,0 +1,12 @@
+{
+  "name": "Места подачи",
+  "icon": "maid_restaurant:waiter_license",
+  "category": "maid_restaurant:glossary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#055864)Место подачи$() задаёт, куда и как доставить блюдо.$(br2)Синим отмечены $(l:maid_restaurant:glossary/maid_storage)$(#055864)$(n)хранилища$()$(). Официантка положит блюдо внутрь.$(br2)В оранжевых точках хранилища нет. Там она поставит блюдо как блок."
+    }
+  ],
+  "sortnum": 6
+}

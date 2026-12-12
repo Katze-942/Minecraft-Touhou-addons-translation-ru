@@ -1,0 +1,18 @@
+{
+  "name": "Звонок для заказов",
+  "icon": "maid_restaurant:order_bell",
+  "category": "maid_restaurant:glossary",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "maid_restaurant:order_bell",
+      "title": "Звонок для заказов",
+      "text": "Звонок хранит $(l:maid_restaurant:glossary/serve_target)$(#055864)$(n)места подачи$()$(). Возьмите его в руку и нажимайте ПКМ по блокам, чтобы поставить или снять отметки."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы установить звонок, присядьте и нажмите ПКМ.$(br2)Чтобы увидеть сохранённые места, возьмите в руку звонок и посмотрите на уже установленный."
+    }
+  ],
+  "sortnum": 8
+}

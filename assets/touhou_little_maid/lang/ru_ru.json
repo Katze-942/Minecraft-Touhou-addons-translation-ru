@@ -1,0 +1,6 @@
+{
+  "ai.touhou_little_maid.chat.llm.deepseek_secret_key_missing": "Ключ API DeepSeek не указан. Перейдите по ссылке ниже, зарегистрируйтесь и оплатите доступ. Затем вставьте ключ в поле «Секретный ключ» в настройках провайдера LLM.",
+  "ai.touhou_little_maid.chat.download_url": "Ссылка: ",
+  "config.touhou_little_maid.global_ai.maid_history_compress_token_limit": "Порог сжатия истории чата с горничной (К)",
+  "config.touhou_little_maid.global_ai.maid_history_compress_token_limit.tooltip": "Если предыдущий запрос к ИИ достиг этого порога, история переписки будет сжата перед следующим сообщением игрока. 1 К = 1024 токена."
+}

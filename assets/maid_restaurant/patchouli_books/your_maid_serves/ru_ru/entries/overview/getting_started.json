@@ -1,0 +1,16 @@
+{
+  "name": "С чего начать",
+  "icon": "minecraft:compass",
+  "category": "maid_restaurant:overview",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:maid_restaurant:glossary/zone_definition)$(#055864)$(n)Выберите зоны$()$()$(br)Отметьте кухню, склад и выдачу.$(br2)$(l:maid_restaurant:glossary/cooking_guide)$(#055864)$(n)Запишите рецепты$()$()$(br)Укажите, какие блюда готовить.$(br2)$(l:maid_restaurant:glossary/licenses)$(#055864)$(n)Выдайте лицензии$()$()$(br)Назначьте горничных в ресторан."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:maid_restaurant:overview/menu_binding)$(#055864)$(n)Настройте меню$()$()$(br)Добавьте в него рецепты.$(br2)$(l:maid_restaurant:glossary/menu)$(#055864)$(n)Откройте меню$()$()$(br)Выберите блюда и сделайте заказ.$(br2)$(l:maid_restaurant:overview/ordering_and_serving)$(#055864)$(n)Дождитесь подачи$()$()$(br)Повар приготовит еду, а официантка принесёт её."
+    }
+  ],
+  "sortnum": 0
+}
